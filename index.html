@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhira Store - Supermarket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Dhira Store</h2>
+            </div>
+            <div class="user-profile">
+                <i class="ph-fill ph-user-circle"></i>
+                <div class="user-info">
+                    <span class="greeting">Welcome back</span>
+                    <span class="user-name">Mega Rewards Member</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="categories"><i class="ph ph-shopping-basket"></i> Grocery</a>
+                <a href="#" class="nav-item" data-target="categories"><i class="ph ph-desktop"></i> Electronics</a>
+                <a href="#" class="nav-item" data-target="categories"><i class="ph ph-t-shirt"></i> Apparel</a>
+                <a href="#" class="nav-item" data-target="categories"><i class="ph ph-house"></i> Home & Decor</a>
+                <a href="#" class="nav-item" data-target="categories"><i class="ph ph-leaf"></i> Fresh Produce</a>
+                <a href="#" class="nav-item" data-target="categories"><i class="ph ph-bread"></i> Bakery</a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="btn-primary-outline">View All Categories</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+            <div class="header-bar">
+                <nav class="top-nav">
+                    <a href="#" class="active" data-target="categories">Categories</a>
+                    <a href="#" data-target="popular">New Arrivals</a>
+                    <a href="#" data-target="offers">Deals</a>
+                    <a href="#" data-action="weekly-flyer">Weekly Flyer</a>
+                </nav>
+                <div class="header-actions">
+                    <div class="search-bar">
+                        <i class="ph ph-magnifying-glass"></i>
+                        <input type="text" placeholder="Search for groceries...">
+                    </div>
+                    <button class="icon-btn"><i class="ph ph-heart"></i></button>
+                    <button class="icon-btn"><i class="ph ph-map-pin"></i></button>
+                    <button class="icon-btn"><i class="ph ph-user"></i></button>
+                    <button class="icon-btn cart-btn">
+                        <i class="ph-fill ph-shopping-cart"></i>
+                        <span class="cart-badge">4</span>
+                    </button>
+                    <button class="header-shop-btn" data-action="shop-now">Shop Now</button>
+                </div>
+            </div>
+        </header>
+
+            <!-- Hero Section -->
+            <section id="hero" class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1920');">
+                <div class="hero-content animated-up">
+                    <span class="hero-badge">ESTABLISHED 1970</span>
+                    <h1>Quality You Can<br>Trust Since 1970</h1>
+                    <p>Experience the heritage of Surat's favorite mega store.<br>Freshness delivered from our family to yours for over 50 years.</p>
+                    <div class="hero-actions">
+                        <button class="btn-primary" data-action="shop-now">Shop Now <i class="ph-bold ph-arrow-right"></i></button>
+                        <button class="btn-secondary" data-action="view-flyer">View Flyer</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section id="categories" class="shop-categories animated-up">
+                <div class="section-header">
+                    <h2>Shop by Category</h2>
+                    <a href="#" class="view-all" data-target="categories" data-target="categories">Explore all <i class="ph-bold ph-caret-right"></i></a>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-egg"></i></div><span>Dairy & Eggs</span></div>
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-apple-logo"></i></div><span>Organic</span></div>
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-wine"></i></div><span>Beverages</span></div>
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-hamburger"></i></div><span>Frozen Food</span></div>
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-drop"></i></div><span>Personal Care</span></div>
+                    <div class="category-card"><div class="cat-icon"><i class="ph-fill ph-cooking-pot"></i></div><span>Kitchenware</span></div>
+                </div>
+            </section>
+
+            <!-- Hot Offers -->
+            <section id="offers" class="hot-offers">
+                <div class="section-header">
+                    <h2>Hot Offers</h2>
+                </div>
+                <div class="offers-grid">
+                    <div class="offer-card orange-offer animated-pop" style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800')">
+                        <div class="offer-content">
+                            <h3>30% OFF</h3>
+                            <h4>On all Grocery Items</h4>
+                            <p>Valid until Sunday. Limited to Mega Rewards members only.</p>
+                            <button class="btn-white">Claim Now</button>
+                        </div>
+                    </div>
+                    <div class="offer-card green-offer animated-pop" style="background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=800')">
+                        <div class="offer-content">
+                            <h3>BIG DEALS</h3>
+                            <h4>Latest Electronics</h4>
+                            <p>Exclusive launch offers on premium appliances and smartphones.</p>
+                            <button class="btn-white">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Items -->
+            <section id="popular" class="popular-items">
+                <div class="section-header">
+                    <h2>Popular Items</h2>
+                    <div class="slider-controls">
+                        <button class="icon-btn" data-action="slide-left"><i class="ph ph-caret-left"></i></button>
+                        <button class="icon-btn" data-action="slide-right"><i class="ph ph-caret-right"></i></button>
+                    </div>
+                </div>
+                <div class="products-row">
+                    <!-- Item 1 -->
+                    <div class="product-card animated-pop">
+                        <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&q=80&w=400" alt="Premium Alpine Strawberries" onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=Image+Unavailable';">
+                        <div class="product-info">
+                            <span class="product-cat">FRESH PRODUCE</span>
+                            <h4>Premium Alpine Strawberries</h4>
+                            <span class="product-size">500g Pack</span>
+                            <div class="product-bottom">
+                                <span class="price">₹249 <span class="old-price">₹299</span></span>
+                                <button class="add-btn"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="product-card animated-pop">
+                        <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=400" alt="Artisan Dark Roast Coffee" onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=Image+Unavailable';">
+                        <div class="product-info">
+                            <span class="product-cat">BEVERAGES</span>
+                            <h4>Artisan Dark Roast Coffee</h4>
+                            <span class="product-size">1kg Bag</span>
+                            <div class="product-bottom">
+                                <span class="price">₹1,250</span>
+                                <button class="add-btn"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="product-card animated-pop">
+                        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=400" alt="Organic Wildflower Honey" onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=Image+Unavailable';">
+                        <div class="product-info">
+                            <span class="product-cat">PANTRY</span>
+                            <h4>Organic Wildflower Honey</h4>
+                            <span class="product-size">450g Jar</span>
+                            <div class="product-bottom">
+                                <span class="price">₹580 <span class="old-price">₹650</span></span>
+                                <button class="add-btn"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="product-card animated-pop">
+                        <img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?auto=format&fit=crop&q=80&w=400" alt="Fresh Imported Blueberries" onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=Image+Unavailable';">
+                        <div class="product-info">
+                            <span class="product-cat">FRESH PRODUCE</span>
+                            <h4>Fresh Imported Blueberries</h4>
+                            <span class="product-size">125g Pack</span>
+                            <div class="product-bottom">
+                                <span class="price">₹320</span>
+                                <button class="add-btn"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="product-card animated-pop">
+                        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=400" alt="Extra Virgin Olive Oil" onerror="this.onerror=null;this.src='https://via.placeholder.com/400x300?text=Image+Unavailable';">
+                        <div class="product-info">
+                            <span class="product-cat">PANTRY</span>
+                            <h4>Extra Virgin Olive Oil</h4>
+                            <span class="product-size">500ml Bottle</span>
+                            <div class="product-bottom">
+                                <span class="price">₹890 <span class="old-price">₹950</span></span>
+                                <button class="add-btn"><i class="ph-bold ph-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid animated-up">
+            <div class="footer-col">
+                <h3>Dhira Store</h3>
+                <p>The heritage mega store serving Surat with quality and trust since 1970. Your daily destination for groceries, electronics, and lifestyle needs.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Contact & Visit</h4>
+                <ul>
+                    <li><i class="ph ph-clock"></i> Store Hours: 8AM - 10PM</li>
+                    <li><i class="ph ph-map-pin"></i> 123 Heritage Lane, Retail City</li>
+                    <li><i class="ph ph-phone"></i> Support: 1800-DS-MEGA</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Rewards Program</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for weekly deals and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address">
+                    <button type="submit" class="btn-primary">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dhira Store Mega Store. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        (function() {
+            const cartBadge = document.querySelector('.cart-badge');
+            let cartCount = parseInt(cartBadge?.textContent || '0', 10);
+            const cursor = document.querySelector('.custom-cursor');
+
+            function scrollToSection(id) {
+                const target = document.getElementById(id);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+
+            function showMessage(message) {
+                alert(message);
+            }
+
+            document.querySelectorAll('[data-target]').forEach(element => {
+                element.addEventListener('click', event => {
+                    event.preventDefault();
+                    const target = element.dataset.target;
+                    if (target) {
+                        scrollToSection(target);
+                    }
+                });
+            });
+
+            const pageHeader = document.querySelector('.top-header');
+            const pageHero = document.querySelector('.hero');
+
+            function handleScroll() {
+                const y = window.scrollY;
+                const threshold = 100;
+
+                if (pageHeader) {
+                    pageHeader.classList.toggle('sticky', y > threshold);
+                }
+                if (pageHero) {
+                    pageHero.classList.toggle('scrolled', y > threshold);
+                }
+            }
+
+            window.addEventListener('scroll', handleScroll);
+            handleScroll();
+
+            document.querySelectorAll('[data-action]').forEach(element => {
+                element.addEventListener('click', event => {
+                    event.preventDefault();
+                    const action = element.dataset.action;
+                    if (!action) return;
+
+                    switch (action) {
+                        case 'shop-now':
+                            scrollToSection('categories');
+                            break;
+                        case 'view-flyer':
+                            showMessage('View Flyer will be available soon.');
+                            break;
+                        case 'weekly-flyer':
+                            showMessage('Weekly Flyer is coming soon. Check back later!');
+                            break;
+                        case 'slide-left':
+                            document.querySelector('.products-row')?.scrollBy({ left: -260, behavior: 'smooth' });
+                            break;
+                        case 'slide-right':
+                            document.querySelector('.products-row')?.scrollBy({ left: 260, behavior: 'smooth' });
+                            break;
+                    }
+                });
+            });
+
+            document.querySelectorAll('.offer-card button').forEach(button => {
+                button.addEventListener('click', event => {
+                    event.preventDefault();
+                    showMessage('Great choice! Check this offer in the shop section.');
+                });
+            });
+
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.addEventListener('click', event => {
+                    event.preventDefault();
+                    if (item.dataset.target) {
+                        scrollToSection(item.dataset.target);
+                    }
+                    const navItems = item.closest('.sidebar-nav')?.querySelectorAll('.nav-item');
+                    navItems?.forEach(el => el.classList.remove('active'));
+                    item.classList.add('active');
+                });
+            });
+
+            document.querySelectorAll('.icon-btn').forEach(button => {
+                if (button.dataset.action) return;
+                button.addEventListener('click', event => {
+                    event.preventDefault();
+                    if (button.classList.contains('cart-btn')) {
+                        showMessage(`Your cart has ${cartCount} item${cartCount === 1 ? '' : 's'}.`);
+                        return;
+                    }
+                    const icon = button.querySelector('i')?.className || '';
+                    if (icon.includes('ph-heart')) {
+                        showMessage('Wishlist opened! Add favorites anytime.');
+                    } else if (icon.includes('ph-map-pin')) {
+                        showMessage('Store locator will be added soon.');
+                    } else if (icon.includes('ph-user')) {
+                        showMessage('Account login is coming soon.');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.add-btn').forEach(button => {
+                button.addEventListener('click', event => {
+                    event.preventDefault();
+                    cartCount += 1;
+                    if (cartBadge) cartBadge.textContent = cartCount;
+                    showMessage('Item added to your cart.');
+                });
+            });
+
+            const newsletterForm = document.querySelector('.newsletter-form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', event => {
+                    event.preventDefault();
+                    const input = newsletterForm.querySelector('input[type="email"]');
+                    const email = input?.value.trim();
+                    if (!email) {
+                        showMessage('Please enter a valid email address.');
+                        return;
+                    }
+                    showMessage(`Thanks for subscribing with ${email}!`);
+                    newsletterForm.reset();
+                });
+            }
+
+            const interactiveElements = document.querySelectorAll('button, a, .nav-item, .add-btn, .icon-btn, .view-all');
+            interactiveElements.forEach(el => {
+                el.addEventListener('mouseenter', () => cursor?.classList.add('hovered'));
+                el.addEventListener('mouseleave', () => cursor?.classList.remove('hovered'));
+            });
+
+            document.addEventListener('mousemove', event => {
+                if (cursor) {
+                    cursor.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+                    cursor.classList.remove('hidden');
+                }
+            });
+
+            document.addEventListener('mouseleave', () => cursor?.classList.add('hidden'));
+            document.addEventListener('mouseenter', () => cursor?.classList.remove('hidden'));
+
+            document.body.classList.add('animate-start');
+            document.querySelectorAll('.animated-up, .animated-pop').forEach((element, index) => {
+                element.style.animationDelay = `${index * 0.08 + 0.1}s`;
+            });
+
+            document.querySelectorAll('a[href="#"]').forEach(link => {
+                if (!link.dataset.target && !link.dataset.action) {
+                    link.addEventListener('click', event => {
+                        event.preventDefault();
+                    });
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
